@@ -4,8 +4,13 @@ Welcome to the android wiki!
 
 ## User
 * id
-* username - String
-* score - Int
+* username
+* score
+
+## Game
+* id
+* player1
+* player2
 
 ## Question
 * id
