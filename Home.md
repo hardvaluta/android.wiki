@@ -15,7 +15,5 @@ Welcome to the android wiki!
 ## Question
 * id
 * text
-* answers
-
-## Answer
+* answers - [String]
 
